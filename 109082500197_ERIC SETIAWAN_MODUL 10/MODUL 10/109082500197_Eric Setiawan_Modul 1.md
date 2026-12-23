@@ -716,7 +716,7 @@ int main() {
 
 ##### Output Soal 1
 
-![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-3/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%203/MODUL%203/Output/soal1.png)
+![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-10/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%2010/MODUL%2010/Output/soal1.png)
 
 ## penjelasan unguided 1
 Program ini buat latihan Binary Search Tree (BST), yaitu data berbentuk pohon yang aturannya angka lebih kecil ditaruh di kiri dan angka lebih besar di kanan. Kodenya dipecah jadi tiga file. File header isinya struct Node (data info, cabang left dan right) serta daftar fungsi. File .cpp fungsinya berisi insertNode buat masukin angka, findNode buat nyari angka, fungsi cetak InOrder, PreOrder, dan PostOrder, serta fungsi buat ngitung jumlah node, total isi, dan kedalaman pohon. Hampir semuanya pakai rekursi, yaitu fungsi yang manggil dirinya sendiri. Di main.cpp, angka 1, 2, 6, 4, 5, 3, 6, 7 dimasukin satu per satu, dan angka 6 yang kedua diabaikan karena sudah ada. Hasilnya InOrder 1 2 3 4 5 6 7, PreOrder 1 2 6 4 3 5 7, dan PostOrder 3 5 4 7 6 2 1. Kedalaman pohonnya 5, jumlah node 7, dan totalnya 28.
